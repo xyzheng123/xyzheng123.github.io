@@ -20,3 +20,8 @@ As a computational biologist, I apply computational tools and omics technologies
 Currently, I serve as one of the co-chairs for the [Einstein-Montefiore Omics Club](https://einsteinomics.github.io/), which is dedicated to educating the community on the applications of omics technologies. In the past, we’ve hosted multiple seminars, workshops, and networking events.
 
 In my personal time, I have a passion for food. I enjoy cooking at home and exploring cuisines from various cultures around New York City.
+
+**QR code for this website**
+======
+
+![QR code](/images/QRcode_XYZ.png)
