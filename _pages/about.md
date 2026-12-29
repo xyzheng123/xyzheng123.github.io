@@ -1,27 +1,35 @@
 ---
 permalink: /
-title: "About me"
+title: "About Me"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-**Background**
-======
-Hello! I am a PhD candidate in the Genetics Department at the Albert Einstein College of Medicine (AECOM). My research focuses primarily on breast cancer initiation, utilizing single-cell RNA sequencing.
+## **Background**
 
-I earned my Master’s in Biomedical Sciences from AECOM and my Bachelor’s in Biology from the University of Pennsylvania. Additionally, I spent two years as a postbaccalaureate fellow at the National Institutes of Health.
+Hello! I am a PhD candidate in the Department of Genetics at the Albert Einstein College of Medicine (AECOM), where my research focuses on breast cancer initiation, single-cell and spatial transcriptomics, and translational oncology.
 
-**Skills and Interests**
-======
-As a computational biologist, I apply computational tools and omics technologies to address challenges in cancer research. I am highly proficient in R and transcriptomic data analysis and possess strong skills in clinical data analysis.
+Before starting my PhD, I earned my Bachelor's in Biology from the University of Pennsylvania, spent two years as a Postbaccalaureate Fellow at the National Institutes of Health (NIH), and completed my MS in Biomedical Sciences at AECOM.
 
-Currently, I serve as one of the co-chairs for the [Einstein-Montefiore Omics Club](https://einsteinomics.github.io/), which is dedicated to educating the community on the applications of omics technologies. In the past, we’ve hosted multiple seminars, workshops, and networking events.
+## **Research & Technical Focus**
 
-In my personal time, I have a passion for food. I enjoy cooking at home and exploring cuisines from various cultures around New York City.
+As a computational biologist, I apply multi-omics and computational approaches to address biological and translational questions in cancer research:
 
-**QR code for this website**
-======
+- **Breast Cancer Initiation & Single-Cell Genomics:** Studying early cellular plasticity, transcriptional heterogeneity, and tumor progression using human single-cell transcriptomic atlases.
+- **Spatial Transcriptomics:** Integrating spatial gene expression (10x Xenium and Visium) with pathology to map tissue architecture and cellular states across tumor evolution.
+- **Translational Oncology & Drug Discovery:** Combining clinical cohorts, pharmacogenomic screens, and computational perturbation modeling to identify patient stratification biomarkers and combination therapy strategies.
+- **Bioinformatics Pipelines & Interactive Tools:** Building scalable R and Python workflows, co-developing the `scDAPP` single-cell pipeline, and creating R Shiny apps so experimental collaborators can explore omics datasets interactively.
 
-![QR code](/images/QRcode_XYZ.png)
+## **Community & Personal**
+
+I serve as a co-chair of the [Einstein-Montefiore Omics Club](https://einsteinomics.github.io/), organizing seminars, workshops, and networking events across the Einstein-Montefiore research community.
+
+Outside of research, I have a passion for food. I enjoy cooking at home and exploring cuisines from different cultures around New York City.
+
+*Full CV is available upon request. Feel free to reach out via [email](mailto:xiangyu.zheng@einsteinmed.edu) or [LinkedIn](https://www.linkedin.com/in/xiang-yu-zheng).*
+
+## **QR Code**
+
+<img src="/images/QRcode_XYZ.png" alt="QR code for xyzheng123.github.io" width="150" />

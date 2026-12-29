@@ -12,8 +12,8 @@ site_theme               : "default"
 title                    : "Xiang Yu Zheng, MS"
 title_separator          : "-"
 name                     : &name "Xiang Yu Zheng"
-description              : &description "Bioinformatic Researcher at AECOM"
-url                      : "https://xyzheng123.github.io/"
+description              : &description "Computational Biologist at Albert Einstein College of Medicine"
+url                      : "https://xyzheng123.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "xyzheng123.github.io"
 
@@ -25,11 +25,11 @@ author:
   avatar           : "Zheng_Xiang_Yu_Portraits_square.jpg"
   name             : "Xiang Yu Zheng"
   pronouns         : # example: "she/her"  
-  bio              : "Bioinformatic Researcher Specialized in Cancer Genomics & Transcriptomics"
+  bio              : "Computational Biologist | Single-Cell & Spatial Genomics, Translational Oncology"
   location         : "New York"
   employer         : # employer
   uri              : # URL
-  email            : # email
+  email            : "xiangyu.zheng@einsteinmed.edu"
 
   # Academic websites
   arxiv            : # URL 
@@ -45,7 +45,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : # Username
+  github           : "xyzheng123"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -118,7 +118,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true     # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
@@ -178,10 +178,16 @@ exclude:
   - LICENSE
   - local
   - log
+  - markdown_generator
   - node_modules
   - package.json*
   - Rakefile
   - README
+  - scripts
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
   - tmp
   - vendor
 keep_files:
@@ -214,13 +220,13 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
 #  talks:
 #    output: true
