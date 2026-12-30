@@ -15,7 +15,7 @@ Before starting my PhD, I earned my Bachelor's in Biology from the University of
 
 ## **Research & Technical Focus**
 
-As a computational biologist, I apply multi-omics and computational approaches to address biological and translational questions in cancer research:
+As a computational biologist cross-trained in experimental oncology, I am passionate about uncovering hidden insights in large-scale cancer data, iteratively refining biological hypotheses, and guiding wet-lab validation. My work spans four core areas:
 
 - **Breast Cancer Initiation & Single-Cell Genomics:** Studying early cellular plasticity, transcriptional heterogeneity, and tumor progression using human single-cell transcriptomic atlases.
 - **Spatial Transcriptomics:** Integrating spatial gene expression (10x Xenium and Visium) with pathology to map tissue architecture and cellular states across tumor evolution.
@@ -24,7 +24,7 @@ As a computational biologist, I apply multi-omics and computational approaches t
 
 ## **Community & Personal**
 
-I serve as a co-chair of the [Einstein-Montefiore Omics Club](https://einsteinomics.github.io/), organizing seminars, workshops, and networking events across the Einstein-Montefiore research community.
+I serve as a co-chair of the [Einstein Omics Club](https://einsteinomics.github.io/), organizing symposia, biohackathons, hands-on coding workshops, and seminars across the Einstein-Montefiore research community.
 
 Outside of research, I have a passion for food. I enjoy cooking at home and exploring cuisines from different cultures around New York City.
 
